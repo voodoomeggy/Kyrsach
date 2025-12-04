@@ -1,0 +1,59 @@
+@page
+@model Kursovaia.Pages.Account.History.PurchasesModel
+@{
+    ViewData["Title"] = "Історія покупок";
+}
+
+<div class="container">
+    <h2>Історія покупок</h2>
+    <hr />
+
+    @if (Model.CurrentUser != null)
+    {
+        <div class="alert alert-info mb-3">
+            <strong>Користувач:</strong> @Model.CurrentUser.Username |
+            <strong>Баланс:</strong> @Model.CurrentUser.Balance.ToString("C")
+        </div>
+    }
+
+    @if (Model.Purchases == null || !Model.Purchases.Any())
+    {
+        <div class="alert alert-info">
+            У вас поки що немає покупок.
+        </div>
+    }
+    else
+    {
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Дата</th>
+                    <th>Товар</th>
+                    <th>Кількість</th>
+                    <th>Ціна за одиницю</th>
+                    <th>Загальна сума</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var purchase in Model.Purchases.OrderByDescending(p => p.PurchaseDate))
+                {
+                    <tr>
+                        <td>@purchase.PurchaseDate.ToString("dd.MM.yyyy HH:mm")</td>
+                        <td>@(Model.GetProductName(purchase.ProductId))</td>
+                        <td>@purchase.Quantity</td>
+                        <td>@((purchase.TotalPrice / purchase.Quantity).ToString("C"))</td>
+                        <td><strong>@purchase.TotalPrice.ToString("C")</strong></td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4"><strong>Всього витрачено:</strong></td>
+                    <td><strong>@Model.Purchases.Sum(p => p.TotalPrice).ToString("C")</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+    }
+
+    <a asp-page="/Shop/Products" class="btn btn-primary">Повернутися до каталогу</a>
+</div>

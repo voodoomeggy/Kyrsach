@@ -1,0 +1,716 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\balance.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\balance.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\data\\repositories\\purchaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:data\\repositories\\purchaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\data\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:data\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\account\\balance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\account\\balance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\history\\purchase.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\history\\purchase.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\history\\purchase.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\history\\purchase.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\shop\\buy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\shop\\buy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\shop\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\shop\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\shop\\products.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\shop\\products.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\pages\\shop\\buy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:pages\\shop\\buy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\helperss\\pagemodelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:helperss\\pagemodelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\interfaces\\ipurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\interfaces\\ipurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\dtos\\purchasedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\dtos\\purchasedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\dtos\\userstatisticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\dtos\\userstatisticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\implementations\\purchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\implementations\\purchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\entity\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:entity\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\data\\interfaces\\ipurchaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:data\\interfaces\\ipurchaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\data\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:data\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\data\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:data\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\helperss\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:helperss\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|c:\\users\\voodo\\source\\repos\\kursovaia\\kursovaia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F4AE65BF-AB20-42E3-B01C-2C3D0E93E2D8}|Kursovaia.csproj|solutionrelative:kursovaia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:20:03.248Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Buy.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Buy.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shop\\Buy.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Buy.cshtml",
+              "RelativeToolTip": "Pages\\Shop\\Buy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:21:20.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Buy.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Buy.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Shop\\Buy.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Buy.cshtml.cs",
+              "RelativeToolTip": "Pages\\Shop\\Buy.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:16:20.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-04T01:33:19.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:26:17.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PurchaseService.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Implementations\\PurchaseService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\PurchaseService.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Implementations\\PurchaseService.cs",
+              "RelativeToolTip": "Services\\Implementations\\PurchaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:29:13.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\UserService.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:28:49.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Implementations\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\ProductService.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Implementations\\ProductService.cs",
+              "RelativeToolTip": "Services\\Implementations\\ProductService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:28:30.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserStatisticsDto.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\DTOs\\UserStatisticsDto.cs",
+              "RelativeDocumentMoniker": "Services\\DTOs\\UserStatisticsDto.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\DTOs\\UserStatisticsDto.cs",
+              "RelativeToolTip": "Services\\DTOs\\UserStatisticsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:27:57.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PurchaseDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\DTOs\\PurchaseDetailsDto.cs",
+              "RelativeDocumentMoniker": "Services\\DTOs\\PurchaseDetailsDto.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\DTOs\\PurchaseDetailsDto.cs",
+              "RelativeToolTip": "Services\\DTOs\\PurchaseDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:27:35.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IPurchaseService.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Interfaces\\IPurchaseService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IPurchaseService.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Interfaces\\IPurchaseService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IPurchaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:26:58.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:26:30.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:26:00.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:25:20.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PageModelHelper.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Helperss\\PageModelHelper.cs",
+              "RelativeDocumentMoniker": "Helperss\\PageModelHelper.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Helperss\\PageModelHelper.cs",
+              "RelativeToolTip": "Helperss\\PageModelHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:19:31.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Helperss\\Session.cs",
+              "RelativeDocumentMoniker": "Helperss\\Session.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Helperss\\Session.cs",
+              "RelativeToolTip": "Helperss\\Session.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:15:02.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Purchase.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\Purchase.cs",
+              "RelativeDocumentMoniker": "Entity\\Purchase.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\Purchase.cs",
+              "RelativeToolTip": "Entity\\Purchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:14:26.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\Product.cs",
+              "RelativeDocumentMoniker": "Entity\\Product.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\Product.cs",
+              "RelativeToolTip": "Entity\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:13:52.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "Entity\\User.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\User.cs",
+              "RelativeToolTip": "Entity\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:13:31.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Entity\\BaseEntity.cs",
+              "RelativeToolTip": "Entity\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:13:03.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PurchaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Repositories\\PurchaseRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\PurchaseRepository.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Repositories\\PurchaseRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\PurchaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:12:27.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:11:55.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:11:18.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IPurchaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Interfaces\\IPurchaseRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Interfaces\\IPurchaseRepository.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Interfaces\\IPurchaseRepository.cs",
+              "RelativeToolTip": "Data\\Interfaces\\IPurchaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:10:45.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Data\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:44:59.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Data\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Data\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:44:24.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Kursovaia.csproj",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Kursovaia.csproj",
+              "RelativeDocumentMoniker": "Kursovaia.csproj",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Kursovaia.csproj",
+              "RelativeToolTip": "Kursovaia.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T15:28:30.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:36:08.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:33:07.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:32:40.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Purchase.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\History\\Purchase.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\History\\Purchase.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\History\\Purchase.cshtml.cs",
+              "RelativeToolTip": "Pages\\History\\Purchase.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:26:21.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Balance.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Balance.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Account\\Balance.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Balance.cshtml.cs",
+              "RelativeToolTip": "Pages\\Account\\Balance.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:25:28.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Products.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Products.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Shop\\Products.cshtml.cs",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Products.cshtml.cs",
+              "RelativeToolTip": "Pages\\Shop\\Products.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:24:25.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Purchase.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\History\\Purchase.cshtml",
+              "RelativeDocumentMoniker": "Pages\\History\\Purchase.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\History\\Purchase.cshtml",
+              "RelativeToolTip": "Pages\\History\\Purchase.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:58:57.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Products.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shop\\Products.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Shop\\Products.cshtml",
+              "RelativeToolTip": "Pages\\Shop\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:58:20.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T13:28:33.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:25:12.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:24:49.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:24:22.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Balance.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Balance.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Account\\Balance.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Account\\Balance.cshtml",
+              "RelativeToolTip": "Pages\\Account\\Balance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:22:56.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\voodo\\source\\repos\\Kursovaia\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:22:15.626Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

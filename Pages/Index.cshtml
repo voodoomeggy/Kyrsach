@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Головна";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Ласкаво просимо до інтернет-магазину!</h1>
+    <p class="lead">Обирайте товари та робіть покупки зручно та швидко</p>
+    <hr />
+    <div class="mt-4">
+        @if (@ViewContext.HttpContext.Session.GetInt32("UserId") == null)
+        {
+            <a asp-page="/Account/Register" class="btn btn-primary btn-lg me-2">Зареєструватися</a>
+            <a asp-page="/Account/Login" class="btn btn-secondary btn-lg me-2">Увійти</a>
+        }
+        <a asp-page="/Shop/Products" class="btn btn-success btn-lg">Переглянути товари</a>
+    </div>
+</div>

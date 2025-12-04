@@ -1,0 +1,46 @@
+@page
+@model Kursovaia.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = "Вхід";
+}
+
+<form method="post">
+    <div>
+        <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #e5dff5 0%, #d5cbeb 100%); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2.5em; border: 4px solid #b8a7db;">
+            🔑
+        </div>
+        <h2 style="border: none; padding: 0; margin-bottom: 0.5rem;">Вхід</h2>
+        <p style="color: #8b7fb8; font-size: 0.95rem;">Увійдіть у свій обліковий запис</p>
+    </div>
+
+    @if (Model.ErrorMessage != null)
+    {
+        <div>
+            @Model.ErrorMessage
+        </div>
+    }
+
+    <div>
+        <label>Ім'я користувача</label>
+        <input type="text"
+               name="Username"
+               value="@Model.Username"
+               placeholder="Введіть ім'я користувача"
+               required />
+    </div>
+
+    <div>
+        <label>Пароль</label>
+        <input type="password"
+               name="Password"
+               placeholder="Введіть пароль"
+               required />
+    </div>
+
+    <button type="submit">🚀 Увійти</button>
+
+    <div style="text-align: center; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 2px solid #e5dff5;">
+        <p style="color: #5a4a7a; margin-bottom: 0.5rem;">Ще не маєте облікового запису?</p>
+        <a href="/Account/Register">✨ Зареєструватися</a>
+    </div>
+</form>

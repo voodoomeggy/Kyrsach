@@ -1,0 +1,23 @@
+[
+  {
+    "Username": "Rita",
+    "Password": "1111",
+    "Balance": 0,
+    "Id": 1,
+    "CreatedAt": "2025-12-04T04:11:00.0989463+02:00"
+  },
+  {
+    "Username": "\u0420\u0456\u0442\u0430",
+    "Password": "4444",
+    "Balance": 0,
+    "Id": 2,
+    "CreatedAt": "2025-12-04T11:00:01.0127353+02:00"
+  },
+  {
+    "Username": "Margo",
+    "Password": "88888",
+    "Balance": 100000,
+    "Id": 3,
+    "CreatedAt": "2025-12-04T12:34:21.0087775+02:00"
+  }
+]

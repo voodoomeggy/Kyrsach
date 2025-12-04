@@ -1,0 +1,70 @@
+@page
+@model Kursovaia.Pages.Shop.ProductsModel
+@{
+    ViewData["Title"] = "Товари";
+}
+
+<div class="container">
+    <div class="row mb-3">
+        <div class="col-md-12">
+            @if (Model.CurrentUser != null)
+            {
+                <div class="alert alert-info">
+                    <strong>Користувач:</strong> @Model.CurrentUser.Username |
+                    <strong>Баланс:</strong> @Model.CurrentUser.Balance.ToString("C")
+                    <a asp-page="/Account/Balance" class="btn btn-sm btn-primary ms-2">Поповнити баланс</a>
+                    <a asp-page="/History/Purchases" class="btn btn-sm btn-secondary ms-2">Історія покупок</a>
+                    <a asp-page="/Account/Logout" class="btn btn-sm btn-outline-danger ms-2">Вийти</a>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-warning">
+                    <a asp-page="/Account/Login" class="btn btn-primary">Увійти</a> або
+                    <a asp-page="/Account/Register" class="btn btn-secondary">Зареєструватися</a>
+                </div>
+            }
+        </div>
+    </div>
+
+    <h2>Каталог товарів</h2>
+    <hr />
+
+    @if (Model.Products == null || !Model.Products.Any())
+    {
+        <p>Товари відсутні</p>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var product in Model.Products)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">@product.Name</h5>
+                            <p class="card-text">@product.Description</p>
+                            <p class="card-text">
+                                <strong>Ціна:</strong> @product.Price.ToString("C")<br />
+                                <strong>На складі:</strong> @product.Stock шт.
+                            </p>
+                            @if (Model.CurrentUser != null)
+                            {
+                                <form method="post" asp-page-handler="Buy">
+                                    <input type="hidden" name="productId" value="@product.Id" />
+                                    <button type="submit" class="btn btn-primary" @(product.Stock == 0 ? "disabled" : "")>
+                                        @(product.Stock == 0 ? "Немає в наявності" : "Купити")
+                                    </button>
+                                </form>
+                            }
+                            else
+                            {
+                                <a asp-page="/Account/Login" class="btn btn-primary">Увійти для покупки</a>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
